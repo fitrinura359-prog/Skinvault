@@ -1,0 +1,133 @@
+{
+  "user": {
+    "nama": "Fitri Nur Aini",
+    "jenis_kulit": "Sensitif",
+    "bahan_pantangan": [
+      "centella asiatica",
+      "alcohol denat",
+      "fragrance"
+    ]
+  },
+  "inventaris": [
+    {
+      "kategori": "Hydrator",
+      "kode": "P01",
+      "nama": "Essence Toner",
+      "merek": "Pyunkang Yul",
+      "harga": 120000.0,
+      "volume_ml": 200.0,
+      "sisa_ml": 200.0,
+      "pao_bulan": 12,
+      "bobot_tekstur": 1,
+      "bahan_aktif": [
+        "Astragalus Root Extract",
+        "Glycerin"
+      ],
+      "tanggal_buka": "2026-11-07",
+      "lolos_patch_test": true
+    },
+    {
+      "kategori": "Hydrator",
+      "kode": "P02",
+      "nama": "Skin Conditioning Gel",
+      "merek": "Hatomugi",
+      "harga": 95000.0,
+      "volume_ml": 180.0,
+      "sisa_ml": 180.0,
+      "pao_bulan": 12,
+      "bobot_tekstur": 3,
+      "bahan_aktif": [
+        "Coix Seed Extract",
+        "Glycerin"
+      ],
+      "tanggal_buka": "2026-11-17",
+      "lolos_patch_test": true
+    },
+    {
+      "kategori": "Sunscreen",
+      "kode": "P03",
+      "nama": "UV Shield Aqua Sunscreen",
+      "merek": "Wardah",
+      "harga": 65000.0,
+      "volume_ml": 40.0,
+      "sisa_ml": 40.0,
+      "pao_bulan": 6,
+      "bobot_tekstur": 4,
+      "bahan_aktif": [
+        "Panthenol",
+        "UV Filter"
+      ],
+      "tanggal_buka": "2026-06-15",
+      "lolos_patch_test": true,
+      "spf": 50
+    },
+    {
+      "kategori": "Exfoliator",
+      "kode": "P04",
+      "nama": "AHA BHA Clarifying Toner",
+      "merek": "COSRX",
+      "harga": 150000.0,
+      "volume_ml": 150.0,
+      "sisa_ml": 150.0,
+      "pao_bulan": 12,
+      "bobot_tekstur": 1,
+      "bahan_aktif": [
+        "Glycolic Acid",
+        "Betaine Salicylate"
+      ],
+      "tanggal_buka": "2026-12-01",
+      "lolos_patch_test": false
+    },
+    {
+      "kategori": "Retinoid",
+      "kode": "P05",
+      "nama": "Gentle Retinol Serum",
+      "merek": "Somethinc",
+      "harga": 115000.0,
+      "volume_ml": 20.0,
+      "sisa_ml": 20.0,
+      "pao_bulan": 6,
+      "bobot_tekstur": 2,
+      "bahan_aktif": [
+        "Encapsulated Retinol",
+        "Ceramide"
+      ],
+      "tanggal_buka": "2026-11-12",
+      "lolos_patch_test": true
+    },
+    {
+      "kategori": "Hydrator",
+      "kode": "P06",
+      "nama": "Low pH Good Morning Gel",
+      "merek": "COSRX",
+      "harga": 110000.0,
+      "volume_ml": 150.0,
+      "sisa_ml": 150.0,
+      "pao_bulan": 12,
+      "bobot_tekstur": 1,
+      "bahan_aktif": [
+        "Tea Tree Leaf Oil",
+        "BHA"
+      ],
+      "tanggal_buka": null,
+      "lolos_patch_test": false
+    },
+    {
+      "kategori": "Hydrator",
+      "kode": "P07",
+      "nama": "toner",
+      "merek": "laneige",
+      "harga": 350.0,
+      "volume_ml": 25.0,
+      "sisa_ml": 25.0,
+      "pao_bulan": 12,
+      "bobot_tekstur": 1,
+      "bahan_aktif": [
+        "2",
+        "4"
+      ],
+      "tanggal_buka": "2026-12-03",
+      "lolos_patch_test": false
+    }
+  ]
+}
